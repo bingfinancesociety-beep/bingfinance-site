@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binghamton University Finance Society</title>
+</head>
+<body style="margin:0">
+<style>#fsnew .lg img,#fsnew img.lg{filter:grayscale(1);opacity:.8;transition:filter .3s,opacity .3s}#fsnew .lg:hover img,#fsnew img.lg:hover{filter:none;opacity:1}#fsnew .lgrid{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:760px){#fsnew .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}#fsnew .lgrid>div{padding:24px 14px!important}#fsnew .lgrid img{max-width:100%!important}#fsnew .story{transition:transform .25s,box-shadow .25s}#fsnew .story:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.08)}</style>
+<style>
+#header,#footer-sections,.header-announcement-bar-wrapper{display:none!important}
+.page-section:has(#fsnew){padding:0!important;min-height:0!important}
+.page-section:has(#fsnew) .content-wrapper{padding:0!important;max-width:none!important}
+.page-section:has(#fsnew) .section-background{display:none!important}
+.fluid-engine:has(#fsnew){display:block!important}
+.fe-block:has(#fsnew),.sqs-block:has(#fsnew){width:100%!important;padding:0!important;grid-area:auto!important}
+#fsnew{width:100%!important;margin-left:0!important}
+#fsnew h1,#fsnew h2,#fsnew h3,#fsnew p{color:inherit;font-family:inherit;letter-spacing:inherit;text-transform:none}
+#fsnew a{text-decoration:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>#fsnew a{color:#1F1F1F}#fsnew a:hover{color:#4A4A4A}
+#fsnew .dd{position:relative}
+#fsnew .dd>.menu{display:none;position:absolute;top:100%;left:0;z-index:20;min-width:240px;background:#1F1F1F;padding:10px 0}
+#fsnew .dd:hover>.menu,#fsnew .dd:focus-within>.menu{display:flex;flex-direction:column}
+#fsnew .menu a{display:block;padding:9px 20px;color:rgba(255,255,255,.75);text-decoration:none;font:500 12px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+#fsnew .menu a:hover{color:#fff}
+#fsnew details{border-top:1px solid #E2E2E2}
+#fsnew details>summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:16px;font:400 21px 'EB Garamond',serif;color:#1F1F1F}
+#fsnew details>summary::-webkit-details-marker{display:none}
+#fsnew details>summary::after{content:"+";font:400 22px Montserrat,sans-serif;color:#4A4A4A}
+#fsnew details[open]>summary::after{content:"–"}
+#fsnew details>p{margin:0 0 22px;color:#4A4A4A;font:400 18px/1.6 'EB Garamond',serif;max-width:760px}
+@media(max-width:900px){#fsnew .navlinks{display:none!important}}
+@keyframes rv{from{opacity:0;transform:translateY(90px) scale(.97)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){#fsnew .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 5% cover 35%}}
+@media (prefers-reduced-motion: reduce){#fsnew .rv{animation:none!important}}
+#fsnew .fqt{min-height:44px;display:inline-flex;align-items:center;padding:10px 2px;cursor:pointer;font:600 12px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8A8A8A;border-bottom:2px solid transparent}
+#fsnew .fqp2{display:none}
+#fq2:checked~section .fqp1{display:none}#fq2:checked~section .fqp2{display:block}
+#fq1:checked~section .fq1l,#fq2:checked~section .fq2l{color:#1F1F1F;border-bottom-color:#1F1F1F}
+#fsnew{width:100vw;margin-left:calc(50% - 50vw);overflow-x:clip;line-height:normal;text-align:left}
+#fsnew img{max-width:none}
+#fsnew h1,#fsnew h2,#fsnew h3,#fsnew p{font-family:inherit}
+</style>
+<style>
+#fsnew .mnav{display:none}
+@media(max-width:900px){#fsnew .mnav{display:block}}
+#fsnew .mnav>summary{list-style:none;cursor:pointer;color:#fff;border:1px solid rgba(255,255,255,.6);padding:10px 14px;font:600 11px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase}
+#fsnew .mnav>summary::-webkit-details-marker{display:none}
+#fsnew .mnav>summary::after{content:none}
+#fsnew .mnav[open]>div{position:absolute;left:0;right:0;top:100%;background:#004633;padding:8px 32px 20px;display:flex;flex-direction:column}
+#fsnew .mnav a{color:rgba(255,255,255,.8);padding:10px 0;font:500 12px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.08)}
+#fsnew .mnav{border-top:0}
+#fsnew table{border-collapse:collapse;width:100%}
+#fsnew th{text-align:left;font:600 11px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#6B6B6B;padding:12px 14px;border-bottom:1px solid #1F1F1F}
+#fsnew td{padding:12px 14px;border-bottom:1px solid #E2E2E2;font-size:18px;vertical-align:top}
+#fsnew .tbl{overflow-x:auto}
+#fsnew .doc a{color:#00563F;border-bottom:1px solid rgba(0,86,63,.3)}
+#fsnew .doc a:hover{border-bottom-color:#00563F}
+#fsnew .card{transition:transform .25s,box-shadow .25s}
+#fsnew a.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.08)}
+#fsnew .subnav a{color:#4A4A4A}#fsnew .subnav a:hover{color:#00563F}
+#fsnew td a[href*=linkedin],#fsnew div>span>a[href*=linkedin]{border-bottom:1px dotted #9AB5AC!important}#fsnew a[href*=linkedin]:hover{color:#00563F!important}
+#fsnew .gi{display:flex;flex-direction:column}#fsnew .gi>*{flex:1}
+#fsnew .dd>.menu{background:#004633!important}
+#fsnew .buy{color:#00563F;font-weight:600}#fsnew .no{color:#8A8A8A}
+@media(max-width:700px){#fsnew h1{font-size:40px!important}#fsnew .two{grid-template-columns:1fr!important}#fsnew .ppl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 14px!important}#fsnew .ppl .gi>div>span:last-child{font-size:14px!important;line-height:1.5!important}#fsnew header a>span{font-size:11px!important;letter-spacing:1.5px!important}#fsnew header img{width:48px!important;height:48px!important}}
+</style>
+<div id="fsnew" style="position: relative; font-family: 'EB Garamond', Garamond, serif; color: #1F1F1F; background: #fff; width: 100%">
+<header style="background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,0)); position: absolute; top: 0; left: 0; right: 0; z-index: 10">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff">
+<img src="https://images.squarespace-cdn.com/content/v1/57f414e0b8a79bc04e0a2729/1475614684362-4TC9ZYDSAVR210HDC0N9/Logo+white.png?format=300w" alt="" style="width: 72px; height: 72px; object-fit: contain; display: block">
+<span style="font: 500 13px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; line-height: 1.5">Binghamton University<br>Finance Society</span>
+</a>
+<nav class="navlinks" style="display: flex; align-items: center; font: 600 11px Montserrat, sans-serif; letter-spacing: 1.2px; text-transform: uppercase; white-space: nowrap">
+<div class="dd"><a href="about.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Finance Society</a>
+<div class="menu">
+<a href="about.html">About &amp; Board</a>
+<a href="programs.html">Programs &amp; Bootcamps</a>
+<a href="competitions.html">Competitions</a>
+<a href="placement.html">Placement</a>
+</div>
+</div>
+<div class="dd"><a href="investment-fund.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Investment Fund</a>
+<div class="menu">
+<a href="investment-fund.html">About</a>
+<a href="investment-fund.html#team">Team</a>
+<a href="investment-fund.html#pitches">Pitches</a>
+<a href="investment-fund.html#publications">Publications</a>
+</div>
+</div>
+<a href="brx.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">BRx</a>
+<a href="wif.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Women in Finance</a>
+<a href="slides.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Resources</a>
+<div class="dd"><a href="careers.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Careers</a>
+<div class="menu">
+<a href="careers.html#ib">Investment Banking</a>
+<a href="careers.html#st">Sales &amp; Trading</a>
+<a href="careers.html#er">Equity Research</a>
+<a href="careers.html#wam">Wealth &amp; Asset Mgmt</a>
+<a href="careers.html#buy">Buy Side</a>
+<a href="careers.html#reading">Reading List</a>
+</div>
+</div>
+<a href="donate.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Donate</a>
+<a href="join.html" style="margin-left: 8px; padding: 12px 18px; border: 1px solid #fff; color: #fff; text-decoration: none">Join</a>
+</nav>
+<details class="mnav"><summary>Menu</summary><div><a href="about.html">Finance Society</a><a href="investment-fund.html">Investment Fund</a><a href="brx.html">BRx</a><a href="wif.html">Women in Finance</a><a href="slides.html">Resources</a><a href="careers.html">Careers</a><a href="placement.html">Placement</a><a href="donate.html">Donate</a><a href="join.html">Join</a></div></details>
+</div>
+</header>
+<section style="position: relative; background: #272727; color: #fff; min-height: 680px; display: flex; align-items: center; overflow: hidden; padding-top: 70px; box-sizing: border-box">
+<img fetchpriority="high" src="https://www.binghamton.edu/news/images/uploads/features/som-building.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: rgba(0,38,28,.58)"></div>
+<div style="position: relative; max-width: 1280px; width: 100%; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<h1 style="margin: 0; font-weight: 400; font-size: 72px; line-height: 1.05">Your Career Starts Here.</h1>
+<p style="margin: 0; font-size: 24px; line-height: 1.45; letter-spacing: .3px; max-width: 700px; color: rgba(255,255,255,.9)">The tools, training and network to land a front office finance career.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 10px">
+<a href="join.html" style="background: #fff; color: #1F1F1F; text-decoration: none; font: 600 13px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; padding: 17px 30px">Join Us</a>
+</div>
+</div>
+</section>
+<section style="border-bottom: 1px solid #E2E2E2">
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 56px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; text-align: center">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 56px; line-height: 1; color: #00563F">$800K+</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #4A4A4A">Assets under management</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 56px; line-height: 1; color: #00563F">~55</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #4A4A4A">Offers for 2026 and 2027</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 56px; line-height: 1; color: #00563F">1,000+</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #4A4A4A">Students on our mailing list</span>
+</div>
+</div>
+</section>
+<section id="why-fs">
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<h2 style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Why FS?</h2>
+<p style="margin: 0; font-size: 26px; line-height: 1.45; max-width: 760px">Front office jobs are hard to get. We teach you the technicals, put you in front of the industry and prepare you to recruit, starting freshman year. No application, no experience needed.</p>
+</div>
+</div>
+</section>
+<section id="our-groups" style="background: #F5F5F5">
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; text-align: center; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">One umbrella, every path</h2>
+<div style="background: #00563F; color: #fff; padding: 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px; color: rgba(255,255,255,.75)">Open to all</span>
+<span style="font-size: 32px; line-height: 1.1">Binghamton University Finance Society</span>
+</div>
+<span style="font-size: 19px; line-height: 1.5; color: rgba(255,255,255,.88); max-width: 560px">Workshops, case competitions, recruiting bootcamps and an alumni speaker series.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 16px">
+<a href="investment-fund.html" class="rv" style="text-decoration: none; color: #1F1F1F; background: #fff; border-top: 3px solid #00563F; padding: 26px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 23px; line-height: 1.15">Binghamton Investment Fund</span>
+<span style="font-size: 17px; line-height: 1.5; color: #4A4A4A">A student-managed $800K+ portfolio covering every S&amp;P 500 sector.</span>
+<span style="margin-top: auto; padding-top: 6px; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Learn more →</span>
+</a>
+<a href="wif.html" class="rv" style="text-decoration: none; color: #1F1F1F; background: #fff; border-top: 3px solid #00563F; padding: 26px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 23px; line-height: 1.15">Women in Finance</span>
+<span style="font-size: 17px; line-height: 1.5; color: #4A4A4A">Mentorship, technical training and recruiting prep for women in finance.</span>
+<span style="margin-top: auto; padding-top: 6px; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Learn more →</span>
+</a>
+<a href="brx.html" class="rv" style="text-decoration: none; color: #1F1F1F; background: #fff; border-top: 3px solid #00563F; padding: 26px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 23px; line-height: 1.15">Binghamton Restructuring &amp; Special Situations Club</span>
+<span style="font-size: 17px; line-height: 1.5; color: #4A4A4A">Restructuring and special situations: debt, credit and bankruptcy.</span>
+<span style="margin-top: auto; padding-top: 6px; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Learn more →</span>
+</a>
+<div class="rv" style="color: #1F1F1F; background: #fff; border-top: 3px solid #00563F; padding: 26px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 23px; line-height: 1.15">Binghamton Venture Fund</span>
+<span style="font-size: 17px; line-height: 1.5; color: #4A4A4A">Sourcing, diligencing and investing in early-stage startups.</span>
+</div>
+<div class="rv" style="color: #1F1F1F; background: #fff; border-top: 3px solid #00563F; padding: 26px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 23px; line-height: 1.15">Wealth Management Club</span>
+<span style="font-size: 17px; line-height: 1.5; color: #4A4A4A">Private wealth and asset management: portfolios, clients and careers.</span>
+</div>
+</div>
+</div>
+</section>
+<section style="background: #00563F; color: #fff">
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #fff">Why front office finance?</h2>
+<p style="margin: 0; font-size: 21px; line-height: 1.6; color: #fff">The front office is the revenue side of a firm: the people who advise on deals, trade securities, publish research and invest capital. The work is client-facing and you carry real responsibility early.</p>
+<p style="margin: 0; font-size: 21px; line-height: 1.6; color: rgba(255,255,255,.8)">A few years in these seats builds the modeling, judgment and network that lead to private equity, hedge funds and corporate roles. Recruiting starts as early as sophomore year, which is why we start with you as a freshman.</p>
+</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column">
+<a href="careers.html#ib" style="text-decoration: none; color: #fff; border-top: 1px solid rgba(255,255,255,.3); padding: 20px 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 24px">Investment Banking →</span>
+<span style="font-size: 18px; color: rgba(255,255,255,.8)">Advising companies on mergers, acquisitions and raising capital.</span>
+</a>
+<a href="careers.html#st" style="text-decoration: none; color: #fff; border-top: 1px solid rgba(255,255,255,.3); padding: 20px 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 24px">Sales &amp; Trading →</span>
+<span style="font-size: 18px; color: rgba(255,255,255,.8)">Making markets and executing trades for institutional clients.</span>
+</a>
+<a href="careers.html#er" style="text-decoration: none; color: #fff; border-top: 1px solid rgba(255,255,255,.3); padding: 20px 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 24px">Equity Research →</span>
+<span style="font-size: 18px; color: rgba(255,255,255,.8)">Covering a sector and publishing Buy and Sell recommendations.</span>
+</a>
+<a href="careers.html#buy" style="text-decoration: none; color: #fff; border-top: 1px solid rgba(255,255,255,.3); border-bottom: 1px solid rgba(255,255,255,.3); padding: 20px 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 24px">Buy Side →</span>
+<span style="font-size: 18px; color: rgba(255,255,255,.8)">Private equity, hedge funds and asset management.</span>
+</a>
+</div>
+</div>
+</section>
+<section>
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 80px 32px 64px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h2 style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Recent offers</h2>
+<p style="margin: 0; font-size: 21px; color: #4A4A4A">Summer and full-time offers for 2026 and 2027.</p>
+</div>
+<div class="lgrid" style="display: grid; border-top: 1px solid #E2E2E2; border-left: 1px solid #E2E2E2">
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Blackstone_Group_logo_%282%29.svg" alt="Blackstone" loading="lazy" style="height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Goldman_Sachs_logo.svg" alt="Goldman Sachs" loading="lazy" style="height: 46px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/J_P_Morgan_Logo_2008_1.svg" alt="J.P. Morgan" loading="lazy" style="height: 24px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Morgan_Stanley_Logo_2024.svg" alt="Morgan Stanley" loading="lazy" style="height: 22px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Moelis_Logo.png/500px-Moelis_Logo.png" alt="Moelis &amp; Company" loading="lazy" style="height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Bank_of_America_logo.svg" alt="Bank of America" loading="lazy" style="height: 20px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Citi_logo_March_2023.svg" alt="Citi" loading="lazy" style="height: 38px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Barclays_logo.svg" alt="Barclays" loading="lazy" style="height: 28px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Jefferies_logo.svg" alt="Jefferies" loading="lazy" style="height: 26px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/en/a/ab/UBS_Logo.svg" alt="UBS" loading="lazy" style="height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Guggenheim_Partners_logo.svg" alt="Guggenheim Partners" loading="lazy" style="height: 16px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Mizuho_logo.svg" alt="Mizuho" loading="lazy" style="height: 34px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Raymond_James_wordmark.svg" alt="Raymond James" loading="lazy" style="height: 16px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/en/4/48/CIBC_logo_2021.svg" alt="CIBC" loading="lazy" style="height: 30px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+<div class="rv lg" style="border-right: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 26px 20px; display: flex; align-items: center; justify-content: center; min-height: 108px">
+<div style="height: 48px; display: flex; align-items: center; justify-content: center"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/TD_Securities_logo.svg" alt="TD Securities" loading="lazy" style="height: 28px; width: auto; max-width: 150px; object-fit: contain; display: block"></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 20px; padding-top: 4px">
+<span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #6B6B6B">Also placed at</span>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 56px">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Logo-SG-Soci%C3%A9t%C3%A9-G%C3%A9n%C3%A9rale.svg" alt="Société Générale" loading="lazy" style="height: 24px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/a/aa/HSBC_logo_%282018%29.svg" alt="HSBC" loading="lazy" style="height: 24px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/0/03/BMO_Logo.svg" alt="BMO" loading="lazy" style="height: 26px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/2/22/Scotiabank_logo.svg" alt="Scotiabank" loading="lazy" style="height: 20px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Wells_Fargo_Logo_%282020%29.svg" alt="Wells Fargo" loading="lazy" style="height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Smbc_logo.svg" alt="SMBC" loading="lazy" style="height: 28px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Keefe%2C_Bruyette_%26_Woods_logo.svg" alt="KBW" loading="lazy" style="height: 30px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/en/5/5a/Oppenheimer-logo.PNG" alt="Oppenheimer" loading="lazy" style="height: 22px; width: auto; max-width: 150px; object-fit: contain; display: block">
+<img class="lg" src="https://upload.wikimedia.org/wikipedia/en/7/78/KeyBank_logo.svg" alt="KeyBanc Capital Markets" loading="lazy" style="height: 20px; width: auto; max-width: 150px; object-fit: contain; display: block">
+</div>
+</div>
+</div>
+</section>
+<section style="background: #F5F5F5">
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h2 style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Member stories</h2>
+<p style="margin: 0; font-size: 21px; color: #4A4A4A; max-width: 720px">Every one of them started at a Finance Society workshop.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="rv story" style="border: 1px solid #E2E2E2; background: #fff; padding: 28px 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 26px; line-height: 1.15">Jacob Abraham</span>
+<span style="font-size: 18px; color: #00563F">Blackstone</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Returning full-time</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Solas Capital</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Bank of America</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #00563F; font-weight:600;">Blackstone</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Hedge fund, then banking, then Blackstone. Founded BRx.</span>
+</div>
+<div class="rv story" style="border: 1px solid #E2E2E2; background: #fff; padding: 28px 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 26px; line-height: 1.15">Zachary Luce</span>
+<span style="font-size: 18px; color: #00563F">Moelis &amp; Company</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Investment Banking</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">J.P. Morgan</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #00563F; font-weight:600;">Moelis</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Corporate banking to an investment banking seat at Moelis.</span>
+</div>
+<div class="rv story" style="border: 1px solid #E2E2E2; background: #fff; padding: 28px 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 26px; line-height: 1.15">Nadia Azeem</span>
+<span style="font-size: 18px; color: #00563F">Société Générale</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Investment Banking</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">PGIM</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #00563F; font-weight:600;">Société Générale</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Portfolio analysis to investment banking.</span>
+</div>
+<div class="rv story" style="border: 1px solid #E2E2E2; background: #fff; padding: 28px 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 26px; line-height: 1.15">Michael Levin</span>
+<span style="font-size: 18px; color: #00563F">Barclays</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Returning full-time</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">National Bank of Canada</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #00563F; font-weight:600;">Barclays</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Power &amp; utilities banking to equity research at Barclays.</span>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="rv" style="max-width: 1080px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; text-align: center; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">What we do</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px">
+<a href="competitions.html#ma" class="rv" style="text-decoration: none; color: #1F1F1F; display: flex; flex-direction: column; gap: 14px">
+<img src="https://images.squarespace-cdn.com/content/v1/57f414e0b8a79bc04e0a2729/1476984211539-0FM382PFCK64XLBUZLWY/Photo+Nov+20%2C+1+41+04+PM.jpg?format=1000w" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #6B6B6B">Fall</span>
+<span style="font-size: 26px">M&amp;A Case Competition</span>
+<span style="font-size: 18px; line-height: 1.55; color: #4A4A4A">Real M&amp;A cases with valuation workshops. Finals at Bank of America in New York.</span>
+</a>
+<a href="competitions.html#er" class="rv" style="text-decoration: none; color: #1F1F1F; display: flex; flex-direction: column; gap: 14px">
+<img src="https://images.squarespace-cdn.com/content/v1/57f414e0b8a79bc04e0a2729/1475695911958-RJZQ2YMU5VGA9NF2EOQ3/043.JPG?format=1000w" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #6B6B6B">Spring</span>
+<span style="font-size: 26px">Barclays Equity Research Competition</span>
+<span style="font-size: 18px; line-height: 1.55; color: #4A4A4A">Teams pitch a stock long or short to alumni judges in the industry.</span>
+</a>
+<a href="programs.html#bootcamps" class="rv" style="text-decoration: none; color: #1F1F1F; display: flex; flex-direction: column; gap: 14px">
+<img src="https://images.squarespace-cdn.com/content/v1/57f414e0b8a79bc04e0a2729/1579635049532-X6O19ERTXQM9DJF46MFR/investment-banking.jpg?format=1000w" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #6B6B6B">Spring · Sophomores</span>
+<span style="font-size: 26px">Recruiting Bootcamps</span>
+<span style="font-size: 18px; line-height: 1.55; color: #4A4A4A">Investment Banking and Markets tracks with modeling, technicals and mock interviews.</span>
+</a>
+</div>
+</div>
+</section>
+<input type="radio" name="fqtab" id="fq1" checked hidden><input type="radio" name="fqtab" id="fq2" hidden>
+<section id="faq" style="background: #F5F5F5">
+<div class="rv" style="max-width: 880px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; text-align: center; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Frequently asked questions</h2>
+<div style="display: flex; justify-content: center; gap: 28px">
+<label for="fq1" class="fqt fq1l">Finance Society</label>
+<label for="fq2" class="fqt fq2l">Investment Fund</label>
+</div>
+<div class="fqp fqp1">
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #E2E2E2">
+<details><summary>How do I join the Finance Society?</summary><p>Click Join at the top right of any page and sign up through B-Engaged to be added to our listserv. All meeting details, workshops and event announcements go out there. There is no application to join.</p></details>
+<details><summary>Do I need finance experience?</summary><p>No. Our workshops start from the fundamentals, and the M&amp;A Case Competition has no prerequisites. Many members join as freshmen and sophomores with no background.</p></details>
+<details><summary>What does the Finance Society do?</summary><p>We run the M&amp;A Case Competition in the fall, the Equity Research Competition in the spring, twice-weekly workshops on technical finance and recruiting, the Investment Banking and Markets bootcamps, and alumni and industry speaker events.</p></details>
+<details><summary>What is the recruiting bootcamp?</summary><p>Our bootcamps prepare sophomores for investment banking and markets internship recruiting. They cover accounting, financial modeling, valuation and interviewing, and include a midterm, mock interviews and industry speaker sessions. Attendance and exam performance are part of staying in the program.</p></details>
+<details><summary>How do I join the Binghamton Investment Fund?</summary><p>The Fund is a separate, selective student-managed portfolio. Junior Analyst applications open at the end of each semester and include a resume, a stock pitch and interviews. Finance Society members are notified by email when applications open.</p></details>
+<details><summary>What if I miss a workshop or bootcamp session?</summary><p>Email us before the session if you can. For the bootcamp, tell us the reason for your absence and we will let you know about any make-up session.</p></details>
+<details><summary>Where do Finance Society members end up?</summary><p>Members have gone on to intern and work at leading investment banks, private equity and hedge funds, and asset managers. See the Placement page for the full list of firms.</p></details>
+<details><summary>Can I get feedback after a competition?</summary><p>Teams can email us after a competition round and we will share what we can from the judges. The M&amp;A Case Competition finals are judged by industry professionals.</p></details>
+<details><summary>I am an alum, recruiter or company. How can I get involved?</summary><p>We host speaker events, bootcamp sessions, networking and competition judging each year. Firms are welcome to host information sessions and share recruiting opportunities. Email bingfinancesociety@gmail.com with a short note and a board member will reply.</p></details>
+<details><summary>Who do I contact with other questions?</summary><p>Email bingfinancesociety@gmail.com.</p></details>
+</div>
+</div>
+<div class="fqp fqp2">
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #E2E2E2">
+<details><summary>What is the Binghamton Investment Fund?</summary><p>A selective, student-managed investment program running a multi-asset portfolio of more than $800,000. Analysts cover S&amp;P 500 sectors, pitch and defend ideas, and work alongside macro and alternatives teams under an Alumni Advisory Board.</p></details>
+<details><summary>How do I apply?</summary><p>Junior Analyst applications open at the end of each semester: a resume submission, a stock pitch, and interviews with the Board of Directors and Portfolio Managers. General interest meetings are held before applications open, and announcements go out by email.</p></details>
+<details><summary>Who can apply?</summary><p>Any Binghamton student interested in investing and front office finance. Freshmen are welcome and prior experience is not required. The process is selective, so prepare your stock pitch and technical fundamentals ahead of time.</p></details>
+<details><summary>I do not have a college GPA yet. What do I enter?</summary><p>Freshmen and first-semester students can enter N/A in the GPA field.</p></details>
+<details><summary>How do interviews and decisions work?</summary><p>Interview slots are scheduled by sign-up after applications close, and decisions are emailed to every applicant. To reschedule or withdraw, reply to your interview email as early as possible.</p></details>
+<details><summary>What happens after the interview?</summary><p>Students who pass the interview round must pass a test at the start of the next semester to be fully accepted into the Fund.</p></details>
+<details><summary>What if I miss the deadline or am not selected?</summary><p>Applications open every semester, so you can apply again next cycle. Many successful applicants apply more than once and use the time to sharpen their stock pitch and compete in Finance Society competitions.</p></details>
+<details><summary>What is the time commitment?</summary><p>Analysts attend a weekly Fund meeting on Fridays, cover their sector with weekly updates and earnings presentations, and pitch ideas to the group. Expect meaningful preparation outside of meetings.</p></details>
+<details><summary>How can I support the Fund or connect as an alum or company?</summary><p>Contributions go directly to the Binghamton University Equities Fund brokerage account and are used only for student-managed investing. Alumni and firms interested in mentoring, speaking or sharing opportunities can email binginvestmentfund@gmail.com.</p></details>
+<details><summary>Who do I contact with other questions?</summary><p>Email binginvestmentfund@gmail.com.</p></details>
+</div>
+</div>
+</div>
+</section>
+<footer style="background: #1F1F1F; color: rgba(255,255,255,.55)">
+<div style="max-width: 1280px; margin: 0 auto; padding: 64px 32px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 28px; font-size: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="color: #fff; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px">Finance Society</span>
+<a href="about.html" style="color: rgba(255,255,255,.6); text-decoration: none">About &amp; Board</a>
+<a href="programs.html" style="color: rgba(255,255,255,.6); text-decoration: none">Programs &amp; Bootcamps</a>
+<a href="competitions.html" style="color: rgba(255,255,255,.6); text-decoration: none">Competitions</a>
+<a href="placement.html" style="color: rgba(255,255,255,.6); text-decoration: none">Placement</a>
+<a href="https://forms.gle/kQy67aMNncC6HnHN8" style="color: rgba(255,255,255,.6); text-decoration: none">Feedback</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="color: #fff; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px">Our groups</span>
+<a href="investment-fund.html" style="color: rgba(255,255,255,.6); text-decoration: none">Investment Fund</a>
+<a href="brx.html" style="color: rgba(255,255,255,.6); text-decoration: none">BRx</a>
+<a href="wif.html" style="color: rgba(255,255,255,.6); text-decoration: none">Women in Finance</a>
+<a href="slides.html" style="color: rgba(255,255,255,.6); text-decoration: none">Resources</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="color: #fff; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px">Careers</span>
+<a href="careers.html#ib" style="color: rgba(255,255,255,.6); text-decoration: none">Investment Banking</a>
+<a href="careers.html#st" style="color: rgba(255,255,255,.6); text-decoration: none">Sales &amp; Trading</a>
+<a href="careers.html#er" style="color: rgba(255,255,255,.6); text-decoration: none">Equity Research</a>
+<a href="careers.html#wam" style="color: rgba(255,255,255,.6); text-decoration: none">Wealth &amp; Asset Mgmt</a>
+<a href="careers.html#buy" style="color: rgba(255,255,255,.6); text-decoration: none">Buy Side</a>
+<a href="careers.html#reading" style="color: rgba(255,255,255,.6); text-decoration: none">Reading List</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="color: #fff; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px">Get involved</span>
+<a href="join.html" style="color: rgba(255,255,255,.6); text-decoration: none">Join</a>
+<a href="donate.html" style="color: rgba(255,255,255,.6); text-decoration: none">Donate</a>
+<a href="https://www.instagram.com/bingfinsoc/" style="color: rgba(255,255,255,.6); text-decoration: none">Instagram</a>
+<a href="https://twitter.com/bingfinsoc" style="color: rgba(255,255,255,.6); text-decoration: none">Twitter</a>
+</div>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 22px 32px 34px; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 16px">
+<span>bingfinancesociety@gmail.com</span>
+<span>Binghamton University Finance Society</span>
+</div>
+</footer>
+</div>
+</body>
+</html>
