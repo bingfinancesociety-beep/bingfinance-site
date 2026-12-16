@@ -1,0 +1,24 @@
+name: fetch-logos
+on:
+  push:
+    branches: [fetch-logos]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download logos
+        run: |
+          mkdir -p assets/img/logos
+          while read -r url; do
+            name=$(basename "$url" | python3 -c "import sys,urllib.parse;print(urllib.parse.unquote(sys.stdin.read().strip()))" | tr ' ' '_')
+            curl -fsSL -A "BingFinanceSite/1.0 (bingfinancesociety@gmail.com)" "$url" -o "assets/img/logos/$name" && echo "ok $name" || echo "FAIL $url"
+            sleep 1
+          done < .github/logo_urls.txt
+          ls -la assets/img/logos
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "bingfinancesociety@gmail.com"
+          git add assets/img/logos && git commit -m "Fetched logos" && git push
