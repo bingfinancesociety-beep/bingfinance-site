@@ -16,10 +16,13 @@ jobs:
           import json,urllib.request,urllib.parse,os,time
           UA={'User-Agent':'BingFinanceSite/1.0 (bingfinancesociety@gmail.com)'}
           def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read()
-          for name in ['William Blair','Grant Thornton','Greystone','BNP Paribas']:
+          for name in ['William Blair','BNP Paribas']:
               q=urllib.parse.quote(f'{name} logo')
               u=f'https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=8&srsearch={q}'
-              d=json.loads(get(u)); print(name,'raw keys',list(d.keys()), d.get('error'))
+              for attempt in range(6):
+                  d=json.loads(get(u))
+                  if 'query' in d: break
+                  print(name,'busy, retry',attempt); time.sleep(10)
               hits=[h['title'] for h in d.get('query',{}).get('search',[]) if 'logo' in h['title'].lower()]
               print(name,'->',hits)
               for i,t in enumerate(hits[:4]):
