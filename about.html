@@ -53,6 +53,8 @@
 #fsnew .mnav>summary::after{content:none}
 #fsnew .mnav[open]>div{position:absolute;left:0;right:0;top:100%;background:#004633;padding:8px 32px 20px;display:flex;flex-direction:column}
 #fsnew .mnav a{color:rgba(255,255,255,.8);padding:10px 0;font:500 12px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.08)}
+#fsnew .mnav a.sub{padding:6px 0 6px 16px;font-size:11px;color:rgba(255,255,255,.6);border-bottom:none}
+#fsnew .mnav[open]>div{max-height:80vh;overflow-y:auto}
 #fsnew .mnav{border-top:0}
 #fsnew table{border-collapse:collapse;width:100%}
 #fsnew th{text-align:left;font:600 11px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#6B6B6B;padding:12px 14px;border-bottom:1px solid #1F1F1F}
@@ -79,23 +81,38 @@
 <nav class="navlinks" style="display: flex; align-items: center; font: 600 11px Montserrat, sans-serif; letter-spacing: 1.2px; text-transform: uppercase; white-space: nowrap">
 <div class="dd"><a href="about.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Finance Society</a>
 <div class="menu">
-<a href="about.html">About &amp; Board</a>
+<a href="about.html#what">About</a>
+<a href="about.html#board">Board</a>
 <a href="programs.html">Programs &amp; Bootcamps</a>
 <a href="competitions.html">Competitions</a>
 <a href="placement.html">Placement</a>
+<a href="slides.html">Resources</a>
 </div>
 </div>
 <div class="dd"><a href="investment-fund.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Investment Fund</a>
 <div class="menu">
-<a href="investment-fund.html">About</a>
+<a href="investment-fund.html#about">About</a>
+<a href="investment-fund.html#apply">Apply</a>
 <a href="investment-fund.html#team">Board &amp; Sector Heads</a>
 <a href="investment-fund.html#pitches">Pitches</a>
 <a href="investment-fund.html#publications">Publications</a>
 </div>
 </div>
-<a href="brx.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">BRx</a>
-<a href="wif.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Women in Finance</a>
-<a href="slides.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Resources</a>
+<div class="dd"><a href="brx.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">BRx</a>
+<div class="menu">
+<a href="brx.html#about">About</a>
+<a href="brx.html#join">Join</a>
+<a href="brx.html#board">Board</a>
+<a href="brx.html#materials">Materials</a>
+</div>
+</div>
+<div class="dd"><a href="wif.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Women in Finance</a>
+<div class="menu">
+<a href="wif.html#about">About</a>
+<a href="wif.html#join">Join</a>
+<a href="wif.html#board">Board</a>
+</div>
+</div>
 <div class="dd"><a href="careers.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Careers</a>
 <div class="menu">
 <a href="careers.html#ib">Investment Banking</a>
@@ -109,7 +126,7 @@
 <a href="donate.html" style="display: block; padding: 14px 10px; color: #fff; text-decoration: none">Donate</a>
 <a href="join.html" style="margin-left: 8px; padding: 12px 18px; border: 1px solid #fff; color: #fff; text-decoration: none">Join</a>
 </nav>
-<details class="mnav"><summary>Menu</summary><div><a href="about.html">Finance Society</a><a href="investment-fund.html">Investment Fund</a><a href="brx.html">BRx</a><a href="wif.html">Women in Finance</a><a href="slides.html">Resources</a><a href="careers.html">Careers</a><a href="placement.html">Placement</a><a href="donate.html">Donate</a><a href="join.html">Join</a></div></details>
+<details class="mnav"><summary>Menu</summary><div><a href="about.html">Finance Society</a><a class="sub" href="about.html#what">About</a><a class="sub" href="about.html#board">Board</a><a class="sub" href="programs.html">Programs &amp; Bootcamps</a><a class="sub" href="competitions.html">Competitions</a><a class="sub" href="placement.html">Placement</a><a class="sub" href="slides.html">Resources</a><a href="investment-fund.html">Investment Fund</a><a class="sub" href="investment-fund.html#about">About</a><a class="sub" href="investment-fund.html#apply">Apply</a><a class="sub" href="investment-fund.html#team">Board &amp; Sector Heads</a><a class="sub" href="investment-fund.html#pitches">Pitches</a><a class="sub" href="investment-fund.html#publications">Publications</a><a href="brx.html">BRx</a><a class="sub" href="brx.html#about">About</a><a class="sub" href="brx.html#join">Join</a><a class="sub" href="brx.html#board">Board</a><a class="sub" href="brx.html#materials">Materials</a><a href="wif.html">Women in Finance</a><a class="sub" href="wif.html#about">About</a><a class="sub" href="wif.html#join">Join</a><a class="sub" href="wif.html#board">Board</a><a href="careers.html">Careers</a><a href="donate.html">Donate</a><a href="join.html">Join</a></div></details>
 </div>
 </header>
 <section style="background: #00563F; color: #fff">
@@ -119,10 +136,10 @@
 <p style="margin: 0; font-size: 22px; line-height: 1.5; max-width: 720px; color: rgba(255,255,255,.88)">Workshops, case competitions and a network of alumni across Wall Street, open to every Binghamton student.</p>
 </div>
 </section>
-<div class="subnav" style="border-bottom: 1px solid #E2E2E2; background: #fff; position: sticky; top: 0; z-index: 5"><div style="max-width: 1080px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 4px 28px"><a href="#what" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">What we do</a><a href="#board" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">Executive Board</a><a href="#past" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">Past boards</a><a href="#faq" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">FAQ</a></div></div>
+<div class="subnav" style="border-bottom: 1px solid #E2E2E2; background: #fff; position: sticky; top: 0; z-index: 5"><div style="max-width: 1080px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 4px 28px"><a href="#what" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">About</a><a href="#board" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">Board</a><a href="#past" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">Past boards</a><a href="#faq" style="padding: 16px 0; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 11px">FAQ</a></div></div>
 <section id="what" style="scroll-margin-top: 60px;">
 <div class="doc" style="max-width: 1080px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 26px">
-<div style="display: flex; flex-direction: column; gap: 10px"><h2 class="rv" style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">What we do</h2><p style="margin: 0; font-size: 20px; line-height: 1.5; color: #4A4A4A; max-width: 760px">The Finance Society teaches Binghamton students the technical skills and the network they need for front office finance careers.</p></div><div class="two" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px"><h2 class="rv" style="margin: 0; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">About the Finance Society</h2><p style="margin: 0; font-size: 20px; line-height: 1.5; color: #4A4A4A; max-width: 760px">The Finance Society teaches Binghamton students the technical skills and the network they need for front office finance careers.</p></div><div class="two" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 <div class="rv gi"><a href="competitions.html" class="card" style="text-decoration: none; color: #1F1F1F; background: #fff; border: 1px solid #E2E2E2; border-top: 3px solid #00563F; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 24px; line-height: 1.15">Case Competitions</span><span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">The M&amp;A Case Competition in the fall and the Equity Research Competition in the spring, judged by alumni on Wall Street.</span><span style="margin-top: auto; padding-top: 6px; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Learn more →</span></a></div>
 <div class="rv gi"><a href="programs.html" class="card" style="text-decoration: none; color: #1F1F1F; background: #fff; border: 1px solid #E2E2E2; border-top: 3px solid #00563F; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 24px; line-height: 1.15">Weekly Workshops</span><span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Twice a week: valuation, modeling and stock screening during competitions, then resumes, networking and recruiting.</span><span style="margin-top: auto; padding-top: 6px; font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Learn more →</span></a></div>
 <div class="rv gi"><div class="card" style="text-decoration: none; color: #1F1F1F; background: #fff; border: 1px solid #E2E2E2; border-top: 3px solid #00563F; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 24px; line-height: 1.15">Speaker Series</span><span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Virtual and in-person sessions with alumni across banking, markets and the buy side.</span></div></div>
