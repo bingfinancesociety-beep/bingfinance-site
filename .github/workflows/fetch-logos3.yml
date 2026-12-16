@@ -1,0 +1,35 @@
+name: fetch-logos3
+on:
+  push:
+    branches: [fetch-logos3]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search Wikimedia Commons for logos
+        run: |
+          mkdir -p assets/img/logos/cand
+          cat > s.py <<'PY'
+          import json,urllib.request,urllib.parse,os,time
+          UA={'User-Agent':'BingFinanceSite/1.0 (bingfinancesociety@gmail.com)'}
+          def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read()
+          for name in ['William Blair','Grant Thornton','Greystone','BNP Paribas']:
+              q=urllib.parse.quote(f'intitle:"{name}" logo')
+              u=f'https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=6&srsearch={q}'
+              hits=[h['title'] for h in json.loads(get(u))['query']['search']]
+              print(name,'->',hits)
+              for i,t in enumerate(hits[:4]):
+                  info=json.loads(get('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url&titles='+urllib.parse.quote(t)))
+                  url=next(iter(info['query']['pages'].values()))['imageinfo'][0]['url']
+                  ext=url.rsplit('.',1)[-1].lower()
+                  fn=f"assets/img/logos/cand/{name.replace(' ','_')}_{i}.{ext}"
+                  open(fn,'wb').write(get(url)); print('  saved',fn,url); time.sleep(1)
+          PY
+          python3 s.py
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "bingfinancesociety@gmail.com"
+          git add assets/img/logos/cand && git commit -m "Logo candidates" && git push || echo nothing
