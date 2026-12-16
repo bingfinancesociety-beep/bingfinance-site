@@ -1,0 +1,27 @@
+name: fetch-logos2
+on:
+  push:
+    branches: [fetch-logos2]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download logos from Wikipedia infoboxes
+        run: |
+          mkdir -p assets/img/logos
+          UA="BingFinanceSite/1.0 (bingfinancesociety@gmail.com)"
+          for t in "Canaccord_Genuity" "Grant_Thornton_International" "Grant_Thornton_LLP" "Greystone_&_Co." "William_Blair_&_Company" "BNP_Paribas"; do
+            q=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$t")
+            url=$(curl -fsSL -A "$UA" "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages&piprop=original&redirects=1&titles=$q" | python3 -c "import sys,json;d=json.load(sys.stdin)['query']['pages'];print(next(iter(d.values())).get('original',{}).get('source',''))")
+            echo "$t -> $url"
+            if [ -n "$url" ]; then ext="${url##*.}"; curl -fsSL -A "$UA" "$url" -o "assets/img/logos/$(echo "$t" | tr -c 'A-Za-z0-9\n' '_').$ext" && echo "ok $t"; fi
+            sleep 1
+          done
+          ls -la assets/img/logos
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "bingfinancesociety@gmail.com"
+          git add assets/img/logos && git commit -m "Fetched logos 2" && git push || echo nothing
