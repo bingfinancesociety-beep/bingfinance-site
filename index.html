@@ -47,9 +47,9 @@
 @supports (animation-timeline: view()){#fsnew .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 5% cover 35%}}
 @media (prefers-reduced-motion: reduce){#fsnew .rv{animation:none!important}}
 #fsnew .fqt{min-height:44px;display:inline-flex;align-items:center;padding:10px 2px;cursor:pointer;font:600 12px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8A8A8A;border-bottom:2px solid transparent}
-#fsnew .fqp2{display:none}
-#fq2:checked~section .fqp1{display:none}#fq2:checked~section .fqp2{display:block}
-#fq1:checked~section .fq1l,#fq2:checked~section .fq2l{color:#1F1F1F;border-bottom-color:#1F1F1F}
+#fsnew .fqp2,#fsnew .fqp3,#fsnew .fqp4{display:none}
+#fq2:checked~section .fqp1,#fq3:checked~section .fqp1,#fq4:checked~section .fqp1{display:none}#fq2:checked~section .fqp2,#fq3:checked~section .fqp3,#fq4:checked~section .fqp4{display:block}
+#fq1:checked~section .fq1l,#fq2:checked~section .fq2l,#fq3:checked~section .fq3l,#fq4:checked~section .fq4l{color:#1F1F1F;border-bottom-color:#1F1F1F}
 #fsnew{width:100vw;margin-left:calc(50% - 50vw);overflow-x:clip;line-height:normal;text-align:left}
 #fsnew img{max-width:none}
 #fsnew h1,#fsnew h2,#fsnew h3,#fsnew p{font-family:inherit}
@@ -352,13 +352,15 @@ dots.forEach(function(d,k){d.onclick=function(){go(k)}});t.addEventListener('scr
 </div>
 </section>
 
-<input type="radio" name="fqtab" id="fq1" checked hidden><input type="radio" name="fqtab" id="fq2" hidden>
+<input type="radio" name="fqtab" id="fq1" checked hidden><input type="radio" name="fqtab" id="fq2" hidden><input type="radio" name="fqtab" id="fq3" hidden><input type="radio" name="fqtab" id="fq4" hidden>
 <section id="faq" style="background: #F5F5F5">
 <div class="rv" style="max-width: 880px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 28px">
 <h2 style="margin: 0; text-align: center; font: 500 22px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F">Frequently asked questions</h2>
-<div style="display: flex; justify-content: center; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px">
 <label for="fq1" class="fqt fq1l">Finance Society</label>
 <label for="fq2" class="fqt fq2l">Investment Fund</label>
+<label for="fq3" class="fqt fq3l">BRx</label>
+<label for="fq4" class="fqt fq4l">Women in Finance</label>
 </div>
 <div class="fqp fqp1">
 <div style="display: flex; flex-direction: column; border-bottom: 1px solid #E2E2E2">
@@ -386,6 +388,27 @@ dots.forEach(function(d,k){d.onclick=function(){go(k)}});t.addEventListener('scr
 <details><summary>What is the time commitment?</summary><p>Analysts attend a weekly Fund meeting on Fridays, cover their sector with weekly updates and earnings presentations, and pitch ideas to the group. Expect meaningful preparation outside of meetings.</p></details>
 <details><summary>How can I support the Fund or connect as an alum or company?</summary><p>Contributions go directly to the Binghamton University Equities Fund brokerage account and are used only for student-managed investing. Alumni and firms interested in mentoring, speaking or sharing opportunities can email binginvestmentfund@gmail.com.</p></details>
 <details><summary>Who do I contact with other questions?</summary><p>Email binginvestmentfund@gmail.com.</p></details>
+</div>
+</div>
+<div class="fqp fqp3">
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #E2E2E2">
+<details><summary>What is BRx?</summary><p>BRx teaches restructuring and credit, with the goal of helping students land investment banking roles, especially in restructuring. It runs fall workshops, a spring case competition and interview prep.</p></details>
+<details><summary>How do I join BRx?</summary><p>No experience is needed. Come to a weekly meeting, then join the mailing list through the form on the <a href="brx.html#join">BRx page</a> or by emailing us with your name and Binghamton email.</p></details>
+<details><summary>Is BRx only for restructuring recruiting?</summary><p>No. Understanding debt helps in all of investment banking, credit and special situations investing.</p></details>
+<details><summary>Does BRx run a case competition?</summary><p>Yes. The Restructuring Case Competition runs each spring, hosted by Houlihan Lokey and judged by industry professionals. See the <a href="competitions.html#brx">Competitions</a> page.</p></details>
+<details><summary>I’m an alum, recruiter or company. How can I get involved?</summary><p>We welcome speakers, judges and recruiting partners. Email bingrestructuring@gmail.com.</p></details>
+<details><summary>Who do I contact with other questions?</summary><p>Email bingrestructuring@gmail.com.</p></details>
+</div>
+</div>
+<div class="fqp fqp4">
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #E2E2E2">
+<details><summary>What is Women in Finance?</summary><p>Women in Finance supports women at Binghamton as they explore finance careers through leadership and professional skills, mentorship and a community with shared goals.</p></details>
+<details><summary>When do applications open?</summary><p>At the beginning of each fall semester. The application link and deadline are posted on the <a href="wif.html#join">Women in Finance page</a>.</p></details>
+<details><summary>Who can apply?</summary><p>Any Binghamton woman interested in exploring careers in finance. No prior finance experience is needed.</p></details>
+<details><summary>What does the application involve?</summary><p>A resume, a short written response and an interview with the Executive Board.</p></details>
+<details><summary>What is the time commitment?</summary><p>One weekly session over an 8–10 week program each fall, plus events, speakers and mentorship.</p></details>
+<details><summary>What will I learn?</summary><p>Careers across financial services with an emphasis on front-office roles, networking and recruiting timelines, Excel and PowerPoint, financial modeling and interview prep.</p></details>
+<details><summary>Who do I contact with other questions?</summary><p>Email bingwomeninfinance@gmail.com.</p></details>
 </div>
 </div>
 </div>
