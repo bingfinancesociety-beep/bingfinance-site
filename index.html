@@ -11,28 +11,6 @@
 #fsnew [style*="background: #fff"][style*="border: 1px solid #E2E2E2"]:not([style*="border-top: 3px"]),#fsnew .tcard{border-top-color:transparent!important}
 #fsnew [style*="background: #fff"][style*="border: 1px solid #E2E2E2"]>img:first-child{border-radius:11px 11px 0 0}
 #fsnew a[style*="background: #fff"][style*="border: 1px solid #E2E2E2"]:hover,#fsnew a.ug-card:hover{box-shadow:0 2px 4px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.10)}
-#fsnew .scard{background:#fff;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 6px 20px rgba(16,24,40,.06);padding:36px 40px;display:grid;grid-template-columns:1fr;gap:22px;max-width:1080px;margin:0 auto;box-sizing:border-box}
-#fsnew .shead{display:flex;align-items:center;gap:22px}
-#fsnew .sph{width:96px;height:96px;border-radius:50%;overflow:hidden;flex:none;background:#E8E8E8}
-#fsnew .sid{display:flex;flex-direction:column;gap:4px}
-#fsnew .sroute{font:600 11px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#00563F}
-#fsnew .sname{font-size:30px;line-height:1.1;color:#1F1F1F}
-#fsnew .smeta{font-size:16px;color:#6B6B6B}
-#fsnew .sstory{margin:0;font-size:20px;line-height:1.6;color:#2E2E2E;font-style:italic;border-left:3px solid #D5E3DD;padding-left:20px}
-#fsnew .spath{list-style:none;margin:6px 0 0;padding:0;display:flex;position:relative}
-#fsnew .spath::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:2px;background:#D5E3DD}
-#fsnew .spath li{flex:1;position:relative;display:flex;flex-direction:column;gap:10px;padding-right:10px;min-width:0}
-#fsnew .spath li:last-child{flex:0 0 auto;padding-right:0}
-#fsnew .spath .sd{width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #9AB5AC;box-sizing:border-box;position:relative;z-index:1}
-#fsnew .spath .start .sd{background:#9AB5AC}
-#fsnew .spath .now .sd{background:#00563F;border-color:#00563F;width:16px;height:16px;margin-top:-1px}
-#fsnew .spath .sl{font:500 11px Montserrat,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#6B6B6B;line-height:1.4}
-#fsnew .spath .now .sl{color:#00563F;font-weight:700}
-#fsnew .snow{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;padding-top:16px;border-top:1px solid #EDEDED}
-#fsnew .snowl{font:600 11px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#6B6B6B}
-#fsnew .snowf{font-size:24px;color:#00563F}
-#fsnew .snowr{font-size:16px;color:#6B6B6B}
-@media (max-width:700px){#fsnew .scard{padding:26px 22px}#fsnew .sstory{font-size:18px}#fsnew .spath{flex-direction:column;gap:14px}#fsnew .spath::before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto}#fsnew .spath li{flex-direction:row;align-items:center;gap:12px}}
 </style>
 </head>
 <body style="margin:0">
@@ -317,30 +295,58 @@ dots.forEach(function(d,k){d.onclick=function(){go(k)}});t.addEventListener('scr
 <div class="tcar">
 <button class="tnav tprev" aria-label="Previous story">‹</button>
 <div class="ttrack">
-<div class="tslide"><article class="scard">
-<div class="shead"><div class="sph"><img src="assets/img/jacob-headshot.jpg" alt="Jacob Abraham" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block"></div><div class="sid"><span class="sroute">The traditional route</span><span class="sname">Jacob Abraham</span><span class="smeta">From Long Island, NY</span></div></div>
-<p class="sstory">Came to Binghamton from Long Island in 2023 and started with a healthcare private equity internship his freshman spring. From there he moved to a long/short hedge fund, Bank of America’s sophomore investment banking program and finally Blackstone, where he returns full-time. Along the way he founded BRx, grew it to 350+ students and brought its case competition to Houlihan Lokey’s New York office.</p>
-<ol class="spath"><li class="start"><span class="sd"></span><span class="sl">Long Island, NY</span></li><li><span class="sd"></span><span class="sl">KVLR Capital</span></li><li><span class="sd"></span><span class="sl">Solas Capital</span></li><li><span class="sd"></span><span class="sl">Bank of America</span></li><li class="now"><span class="sd"></span><span class="sl">Blackstone</span></li></ol>
-<div class="snow"><span class="snowl">Today</span><span class="snowf">Blackstone</span><span class="snowr">Returning full-time</span></div>
-</article></div>
-<div class="tslide"><article class="scard">
-<div class="shead"><div class="sph"><img src="assets/img/IMG_8920-3e86b20a.jpg" alt="Zachary Luce" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block"></div><div class="sid"><span class="sroute">The transfer route</span><span class="sname">Zachary Luce</span><span class="smeta">From Allegany, NY</span></div></div>
-<p class="sstory">Grew up in Allegany, a small town in western New York, and started college at SUNY Fredonia, where he ran the Finance &amp; Economics Society. He transferred to Binghamton in 2025, went from a corporate finance internship in Buffalo to J.P. Morgan corporate banking in Houston, and will join Moelis in M&amp;A and restructuring.</p>
-<ol class="spath"><li class="start"><span class="sd"></span><span class="sl">Allegany, NY</span></li><li><span class="sd"></span><span class="sl">SUNY Fredonia</span></li><li><span class="sd"></span><span class="sl">Opta Group</span></li><li><span class="sd"></span><span class="sl">J.P. Morgan</span></li><li class="now"><span class="sd"></span><span class="sl">Moelis</span></li></ol>
-<div class="snow"><span class="snowl">Today</span><span class="snowf">Moelis &amp; Company</span><span class="snowr">Investment Banking</span></div>
-</article></div>
-<div class="tslide"><article class="scard">
-<div class="shead"><div class="sph"><img src="assets/img/IMG_8929-a34e6171.jpg" alt="Nadia Azeem" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block"></div><div class="sid"><span class="sroute">The early-start route</span><span class="sname">Nadia Azeem</span><span class="smeta">From New York, NY</span></div></div>
-<p class="sstory">A Bronx Science graduate, she joined the Finance Society as a freshman and went through our Investment Banking Bootcamp, which she now teaches. She studied at the London School of Economics, was a Girls Who Invest scholar, interned on the high-yield desk in PGIM’s Portfolio Analysis Group and will join Société Générale’s M&amp;A group.</p>
-<ol class="spath"><li class="start"><span class="sd"></span><span class="sl">New York, NY</span></li><li><span class="sd"></span><span class="sl">Girls Who Invest</span></li><li><span class="sd"></span><span class="sl">PGIM</span></li><li class="now"><span class="sd"></span><span class="sl">Société Générale</span></li></ol>
-<div class="snow"><span class="snowl">Today</span><span class="snowf">Société Générale</span><span class="snowr">Investment Banking</span></div>
-</article></div>
-<div class="tslide"><article class="scard">
-<div class="shead"><div class="sph"><img src="assets/img/william-binnie.jpg" alt="William Morais Binnie" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block"></div><div class="sid"><span class="sroute">The international route</span><span class="sname">William Morais Binnie</span><span class="smeta">From Porto, Portugal</span></div></div>
-<p class="sstory">Played professional tennis on the ITF circuit out of Porto, Portugal before coming to Binghamton, where he captained the Division I men’s tennis team to back-to-back NEC titles and was named 2025 NEC Scholar-Athlete of the Year. He was Communication Services Sector Head for the Investment Fund and Vice President of the Venture Fund, then joined Nomura’s consumer investment banking group full-time after his summer internship.</p>
-<ol class="spath"><li class="start"><span class="sd"></span><span class="sl">Porto, Portugal</span></li><li><span class="sd"></span><span class="sl">Pro Tennis</span></li><li><span class="sd"></span><span class="sl">Division I Tennis</span></li><li><span class="sd"></span><span class="sl">Investment Fund</span></li><li class="now"><span class="sd"></span><span class="sl">Nomura</span></li></ol>
-<div class="snow"><span class="snowl">Today</span><span class="snowf">Nomura</span><span class="snowr">Investment Banking</span></div>
-</article></div>
+<div class="tslide"><div class="tcard"><div style="position:relative;width:168px;height:210px;flex:none;overflow:hidden;background:#E8E8E8"><img src="assets/img/image-874f9f94.jpg" alt="Jacob Abraham" loading="lazy" style="position:absolute;width:254.72%;max-width:none;left:-81.18%;top:-18.64%;display:block"></div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F; margin-bottom: 4px">The traditional route</span>
+<span style="font-size: 26px; line-height: 1.15">Jacob Abraham</span>
+<span style="font-size: 18px; color: #00563F">Blackstone</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Returning full-time</span>
+<span style="font-size: 15px; color: #6B6B6B">From Long Island, NY</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">KVLR Capital</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Solas Capital</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Bank of America</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; color: #00563F; font-weight:600;">Blackstone</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Came to Binghamton from Long Island in 2023 and started with a healthcare private equity internship his freshman spring. From there he moved to a long/short hedge fund, Bank of America’s sophomore investment banking program and finally Blackstone, where he returns full-time. Along the way he founded BRx, grew it to 350+ students and brought its case competition to Houlihan Lokey’s New York office.</span>
+</div>
+</div></div>
+<div class="tslide"><div class="tcard"><img src="assets/img/IMG_8920-3e86b20a.jpg" alt="Zachary Luce" loading="lazy" style="width:168px;height:210px;flex:none;object-fit:cover;object-position:center 25%;display:block;background:#E8E8E8">
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F; margin-bottom: 4px">The transfer route</span>
+<span style="font-size: 26px; line-height: 1.15">Zachary Luce</span>
+<span style="font-size: 18px; color: #00563F">Moelis &amp; Company</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Investment Banking</span>
+<span style="font-size: 15px; color: #6B6B6B">From Allegany, NY</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">SUNY Fredonia</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Opta Group</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">J.P. Morgan</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; color: #00563F; font-weight:600;">Moelis</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Grew up in Allegany, a small town in western New York, and started college at SUNY Fredonia, where he ran the Finance &amp; Economics Society. He transferred to Binghamton in 2025, went from a corporate finance internship in Buffalo to J.P. Morgan corporate banking in Houston, and will join Moelis in M&amp;A and restructuring.</span>
+</div>
+</div></div>
+<div class="tslide"><div class="tcard"><img src="assets/img/IMG_8929-a34e6171.jpg" alt="Nadia Azeem" loading="lazy" style="width:168px;height:210px;flex:none;object-fit:cover;object-position:center 25%;display:block;background:#E8E8E8">
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F; margin-bottom: 4px">The early-start route</span>
+<span style="font-size: 26px; line-height: 1.15">Nadia Azeem</span>
+<span style="font-size: 18px; color: #00563F">Société Générale</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Investment Banking</span>
+<span style="font-size: 15px; color: #6B6B6B">From New York, NY</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Girls Who Invest</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">PGIM</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; color: #00563F; font-weight:600;">Société Générale</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">A Bronx Science graduate, she joined the Finance Society as a freshman and went through our Investment Banking Bootcamp, which she now teaches. She studied at the London School of Economics, was a Girls Who Invest scholar, interned on the high-yield desk in PGIM’s Portfolio Analysis Group and will join Société Générale’s M&amp;A group.</span>
+</div>
+</div></div>
+<div class="tslide"><div class="tcard"><img src="assets/img/william-binnie.jpg" alt="William Morais Binnie" loading="lazy" style="width:168px;height:210px;flex:none;object-fit:cover;object-position:center 25%;display:block;background:#E8E8E8">
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font: 600 11px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #00563F; margin-bottom: 4px">The international route</span>
+<span style="font-size: 26px; line-height: 1.15">William Morais Binnie</span>
+<span style="font-size: 18px; color: #00563F">Nomura</span>
+<span style="font: 500 12px Montserrat, sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 10px; color: #6B6B6B">Investment Banking</span>
+<span style="font-size: 15px; color: #6B6B6B">From Porto, Portugal</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 12px 0; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED"><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Pro Tennis</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Division I Tennis</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; ">Investment Fund</span><span aria-hidden="true" style="color: #B5B5B5">→</span><span style="font: 500 11px Montserrat, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #6B6B6B; color: #00563F; font-weight:600;">Nomura</span></div>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4A">Played professional tennis on the ITF circuit out of Porto, Portugal before coming to Binghamton, where he captained the Division I men’s tennis team to back-to-back NEC titles and was named 2025 NEC Scholar-Athlete of the Year. He was Communication Services Sector Head for the Investment Fund and Vice President of the Venture Fund, then joined Nomura’s consumer investment banking group full-time after his summer internship.</span>
+</div>
+</div></div>
 </div>
 <button class="tnav tnext" aria-label="Next story">›</button>
 </div>
